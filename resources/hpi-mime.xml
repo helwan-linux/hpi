@@ -3,6 +3,8 @@
     <mime-type type="application/x-arch-package">
         <comment>Arch Linux Package</comment>
         <comment xml:lang="en">Arch Linux Package</comment>
+        <icon name="application-x-arch-package"/>
+        <generic-icon name="package-x-generic"/>
         <glob pattern="*.pkg.tar.zst"/>
     </mime-type>
 </mime-info>

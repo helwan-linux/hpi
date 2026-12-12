@@ -1,7 +1,7 @@
 
 pkgname=hpi
 pkgver=1.0.0
-pkgrel=2
+pkgrel=3
 pkgdesc="Helwan Package Installer for Arch Linux packages"
 arch=('x86_64')
 url="https://github.com/helwan-linux/hpi"
@@ -32,6 +32,9 @@ package() {
 
     install -Dm644 resources/icons/hpi.svg \
         "$pkgdir/usr/share/icons/hicolor/scalable/apps/hpi.svg"
+
+    install -Dm644 resources/icons/hpi.svg \
+        "$pkgdir/usr/share/icons/hicolor/scalable/mimetypes/application-x-arch-package.svg"
 
     install -Dm644 resources/install_pkg.nemo_action \
         "$pkgdir/usr/share/hpi/install_pkg.nemo_action"
